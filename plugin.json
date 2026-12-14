@@ -1,0 +1,22 @@
+{
+  "api_version": "evenrel.plugin.v1",
+  "id": "evenrel.github",
+  "version": "1.0.0",
+  "name": "GitHub",
+  "capability": "evenrel.user.authentication.v1",
+  "protocol": "oauth2",
+  "pkce": "S256",
+  "authorization_endpoint": "https://github.com/login/oauth/authorize",
+  "token_endpoint": "https://github.com/login/oauth/access_token",
+  "user_endpoint": "https://api.github.com/user",
+  "emails_endpoint": "https://api.github.com/user/emails",
+  "subject_field": "id",
+  "scopes": [
+    "read:user",
+    "user:email"
+  ],
+  "allowed_hosts": [
+    "github.com",
+    "api.github.com"
+  ]
+}
